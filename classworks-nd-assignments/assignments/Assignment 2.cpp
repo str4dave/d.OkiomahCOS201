@@ -1,0 +1,27 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, temp;
+
+    // Input two numbers
+    cout << "Enter first number: ";
+    cin >> a;
+    cout << "Enter second number: ";
+    cin >> b;
+
+    // Display original values
+    cout << "\nBefore swapping:" << endl;
+    cout << "a = " << a << ", b = " << b << endl;
+
+    // Swap using a temporary variable
+    temp = a;
+    a = b;
+    b = temp;
+
+    // Display swapped values
+    cout << "\nAfter swapping:" << endl;
+    cout << "a = " << a << ", b = " << b << endl;
+
+    return 0;
+}
